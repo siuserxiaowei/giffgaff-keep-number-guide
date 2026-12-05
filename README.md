@@ -1,14 +1,36 @@
 # 2026 英国 giffgaff 实体 SIM / eSIM 激活、3DS 支付、保号与中国漫游全攻略
 
-[English Version](README.en.md) · [7 个免费免登录工具合集](https://getgiffgaff.com/tools/) · [2026 停机风险自测](https://getgiffgaff.com/tools/disconnection-risk-check/) · [180 天保号日历 (`.ics`)](https://getgiffgaff.com/tools/keep-number-reminder/) · [中文官网指南](https://getgiffgaff.com/)
+[English Version](README.en.md) · [8 个免费免登录工具合集](https://getgiffgaff.com/tools/) · [£3 月套餐 vs £0 PAYG 对比](https://getgiffgaff.com/guides/giffgaff-3-pound-plan-china-keep-number/) · [2026 停机风险自测](https://getgiffgaff.com/tools/disconnection-risk-check/) · [180 天保号日历 (`.ics`)](https://getgiffgaff.com/tools/keep-number-reminder/) · [中文官网指南](https://getgiffgaff.com/)
 
 > **独立声明**：本仓库由独立第三方英国 SIM 教程与免费工具站 [getgiffgaff.com](https://getgiffgaff.com/) 维护，**非英国 giffgaff Ltd. 官方组织**，不代表官方客服。所有资费、条款、PAC 携号转网与退款规则请以 [giffgaff.com](https://www.giffgaff.com/) 及 [help.giffgaff.com](https://help.giffgaff.com/) 官方页面为准。
 
-> **2026-12 更新亮点**：新增 **7 个免费免登录浏览器工具**、**国内银行卡 3DS 激活拒付急救方案**、**6 个自然月休眠 vs 2026 长期海外漫游停机区分**、**30 天 PAC 携号转网与 90 天余额退款窗口**，以及更稳妥的多国备选保号方案对比。
+> **2026-12 最新更新**：
+> - 新增 **giffgaff £3/月套餐 vs £0/月 PAYG（年费 £0.60）实测对比**（避坑高价月租）
+> - 新增 **2026 低成本保号卡横评（英国 giffgaff vs 新西兰 One NZ 360 天 vs 美国 ENC）**
+> - 新增 **新加坡银行开户手机号（OCBC / DBS / UOB Digital Token）2026 实战指南** 与 **4 篇白卡/空白卡全流程指南**
+> - 免费免登录浏览器工具增至 **8 个**（新增 **网络与漫游覆盖检测工具**）
 
 ---
 
-## 7 个免费免登录浏览器工具（纯前端计算，无需注册）
+## 2026-12 核心避坑：giffgaff £3/月套餐 vs £0/月 PAYG（约 £0.60/年）
+
+很多国内新手激活时容易误选或被推荐购买每月 £3 的低价月度套餐，但**英国本地月度 Plan 的语音和流量包仅限英国及指定欧盟漫游使用，在中国大陆漫游完全不能抵扣**。仅在国内收短信与保号，选择 **£0 月租 PAYG（仅充 Credit 余额）** 成本低 60 倍：
+
+| 对比维度 | £3/月 Plan（月度套餐） | £0/月 PAYG（仅充 Credit 余额） |
+| :--- | :--- | :--- |
+| **年度保号成本** | **£36 / 年**（每月自动扣 £3） | **约 £0.60 / 年**（每 5 个月发 1 条 £0.30 短信即可） |
+| **中国大陆收短信** | 免费（但白交了 £3 月费） | **免费（£0）**，无月租 |
+| **套餐内流量/通话在中国可用？** | ❌ 不可用（中国大陆漫游仍需额外扣 Credit） | 按需扣 Credit（日常关闭数据漫游即可避免扣费） |
+| **首充 £10 可用多久** | 3 个月左右即耗尽 | 仅保号收短信可用数年（需每 6 个自然月内计费 1 次） |
+| **适用人群** | 人在英国/欧盟短期本地轻度使用 | **长期在国内或海外保号、接收海外平台/银行验证码** |
+
+👉 深度拆解与取消自动续费步骤：
+- 中文完整指南：[giffgaff £3 套餐国内保号避坑 vs £0 PAYG 对比](https://getgiffgaff.com/guides/giffgaff-3-pound-plan-china-keep-number/)
+- English Guide: [giffgaff £3 Plan vs £0 PAYG (60p/Year) for China Keep-Number](https://getgiffgaff.com/en/guides/giffgaff-3-pound-plan-china-keep-number/)
+
+---
+
+## 8 个免费免登录浏览器工具（纯前端计算，无需注册）
 
 所有工具均可直接在浏览器使用，汇总入口：[中文工具中心](https://getgiffgaff.com/tools/) · [English Tools Hub](https://getgiffgaff.com/en/tools/)
 
@@ -17,16 +39,17 @@
 | **2026 停机风险与备选卡诊断** | 区分 6 个自然月休眠与 2026 长期海外漫游停机风险，匹配更稳妥的备用 SIM 方案 | [打开诊断工具](https://getgiffgaff.com/tools/disconnection-risk-check/) |
 | **第 5 个月 `.ics` 保号日历提醒** | 按上次计费/充值日期生成第 5 个月提前提醒日历文件，兼容 Apple / Google / Outlook | [生成 `.ics` 日历](https://getgiffgaff.com/tools/keep-number-reminder/) |
 | **24 机型 eSIM 与国行 iPhone Air 检测** | 核查 24 款主流机型及国行 iPhone Air 纯 eSIM 限制、锁机状态与换卡风险 | [检测设备兼容性](https://getgiffgaff.com/tools/esim-compatibility/) |
-| **30 秒海外保号 SIM 选卡器** | 按预算、验证码需求与长期漫游稳定性，快速筛选英国/美国/香港 0 月租保号方案 | [开始 30 秒选卡](https://getgiffgaff.com/tools/sim-selector/) |
+| **30 秒海外保号 SIM 选卡器** | 按预算、验证码需求与长期漫游稳定性，快速筛选英国/美国/香港/新西兰低成本保号方案 | [开始 30 秒选卡](https://getgiffgaff.com/tools/sim-selector/) |
 | **中国漫游 PAYG 费用试算** | 估算国内发短信、接打电话、误开漫游数据的按量（Credit）扣费成本 | [试算漫游费用](https://getgiffgaff.com/tools/china-roaming-cost/) |
 | **英国邮编格式校验器** | 校验激活/填表所需的英国 Postcode 语法格式（如 `SW1A 1AA`），避免填错被拒 | [校验英国邮编](https://getgiffgaff.com/tools/uk-postcode/) |
-| **G0 新卡 / G2 成品卡现金总成本试算** | 对比未激活空白卡（G0）与已激活卡（G2）的购卡、首充 £10 与首年保号现金成本 | [对比总成本](https://getgiffgaff.com/tools/g0-g2-total-cost/) |
+| **G0 白卡 / G2 已激活卡现金成本试算** | 对比未激活空白卡（G0）与已激活成品卡（G2）的购卡、首充 £10 与首年保号现金成本 | [对比总成本](https://getgiffgaff.com/tools/g0-g2-total-cost/) |
+| **英国 O2 与中国漫游网络覆盖检测** | 核查英国 O2 频段覆盖、中国大陆移动/联通漫游信号兼容与手动选网建议 | [检测网络覆盖](https://getgiffgaff.com/tools/network-coverage-checker/) |
 
 ---
 
 ## 目录
 
-- [1. 激活实体卡与国内银行卡 3DS 拒付急救](#1-激活实体卡与国内银行卡-3ds-拒付急救)
+- [1. 白卡（空白卡）入手、激活与国内银行卡 3DS 拒付急救](#1-白卡空白卡入手激活与国内银行卡-3ds-拒付急救)
 - [2. 中国漫游资费（PAYG）](#2-中国漫游资费payg)
 - [3. 2026 保号规则：6 个自然月休眠 vs 长期海外漫游停机](#3-2026-保号规则6-个自然月休眠-vs-长期海外漫游停机)
 - [4. 停机后救援：30 天 PAC 携号转网与 90 天余额退款窗口](#4-停机后救援30-天-pac-携号转网与-90-天余额退款窗口)
@@ -34,16 +57,23 @@
 - [6. 收不到短信与“外呼限制”排查](#6-收不到短信与外呼限制排查)
 - [7. 更改号码、邮箱与密码](#7-更改号码邮箱与密码)
 - [8. 激活 eSIM、国行 iPhone Air 限制与转回实体卡风险](#8-激活-esim国行-iphone-air-限制与转回实体卡风险)
-- [9. 欧盟漫游与更稳妥的海外备选保号卡](#9-欧盟漫游与更稳妥的海外备选保号卡)
+- [9. 欧盟漫游、新加坡银行开户与 2026 低成本海外备选保号卡](#9-欧盟漫游新加坡银行开户与-2026-低成本海外备选保号卡)
 
 ---
 
-## 1. 激活实体卡与国内银行卡 3DS 拒付急救
+## 1. 白卡（空白卡）入手、激活与国内银行卡 3DS 拒付急救
 
+### 白卡专题四篇必读（2026-12 新增）
+- **选卡路径**：[giffgaff 空白卡（G0）vs 已激活成品卡（G2）完整对比](https://getgiffgaff.com/guides/giffgaff-blank-sim-vs-activated-sim/)
+- **平邮丢件排查**：[官网免费 giffgaff 卡寄中国大陆收不到怎么办？](https://getgiffgaff.com/guides/giffgaff-free-sim-not-arrived-china/)
+- **激活码核对**：[giffgaff 白卡 6 位激活码与背面 13/16 位串码说明](https://getgiffgaff.com/guides/giffgaff-white-sim-6-digit-activation-code/)
+- **首充赠金机制**：[空白卡首次充值 £10 获取 £5 赠金（Bonus Credit）规则详解](https://getgiffgaff.com/guides/giffgaff-blank-sim-first-topup-5-pound-bonus/)
+
+### 标准激活步骤
 1. 确认手机无运营商网络锁（iPhone 设置 → 通用 → 关于本机 → 运营商锁显示 `无 SIM 卡限制`）。
 2. 访问 [giffgaff 激活页](https://www.giffgaff.com/activate)，输入卡片上的 6 位（或背面 13/16 位）激活码。
 3. 绑定**长期可收信的常用邮箱**（后续登录、换卡、找回账号都依赖邮箱验证码），如需填写英国邮编可先用 [英国邮编格式校验器](https://getgiffgaff.com/tools/uk-postcode/) 核对格式。
-4. 仅在国内长期保号收短信：在套餐页拉到最底部选择 **Pay as you go（仅充 Credit 余额，不选月度 Plan）**，最低充值 **£10**。
+4. 仅在国内长期保号收短信：在套餐页拉到最底部选择 **Pay as you go（仅充 Credit 余额，不选 £3 或其他月度 Plan）**，最低充值 **£10**。
 5. **国内银行卡 3DS 验证失败 / 支付被拒怎么办？**
    - 切勿反复刷同一张国内双币卡，频繁失败容易触发风控锁卡或账号异常。
    - **稳妥解法**：改用 **16 位官方 £10 充值券（Top-up Voucher）** 走 `Redeem a top-up voucher` 通道完成激活，绕开国内发卡行 3DS 拦单。
@@ -71,7 +101,7 @@
 
 | 操作 | 是否重置 6 个月计时 | 建议 |
 | :--- | :--- | :--- |
-| 发送 1 条普通国际短信（如发给国内或英国号） | ✅ **有效** | 成本最低，几分钟内可在后台核对扣费记录 |
+| 发送 1 条普通国际短信（如发给国内或英国号） | ✅ **有效** | 成本最低（£0.30），几分钟内可在后台核对扣费记录 |
 | 拨打 1 通短电话或产生 PAYG 计费 | ✅ **有效** | 操作前务必保持数据漫游关闭 |
 | 充值 Credit 余额或购买 Plan | ✅ **有效** | 适合余额不足时顺带续期 |
 | 仅接收免费短信（收验证码） | ❌ **无效** | **新手最常踩坑点**：收短信免费不计费，不重置计时 |
@@ -110,7 +140,7 @@
 
 - **收不到短信**：
   1. 检查手机自带/第三方安全软件的境外及 `+44` 短信拦截箱。
-  2. **手动选网（Manual Roam）**：关闭蜂窝网络“自动选网”，手动切换为中国移动或中国联通后重启。
+  2. **手动选网（Manual Roam）**：关闭蜂窝网络“自动选网”，手动切换为中国移动或中国联通后重启；可先用 [网络与漫游覆盖检测工具](https://getgiffgaff.com/tools/network-coverage-checker/) 核查当地漫游网络适配。
   3. 登录官网核查号码是否处于休眠回收、漫游停机或风控禁用状态。
 - **打电话提示“设置了限制”**：
   - 检查双卡设置中的“国际漫游呼叫限制”、当前余额是否低于最低通话门槛，以及官网 **Account → Service settings** 中的呼出/漫游开关与 `Credit spend cap` 上限（详见：[余额消费上限说明](https://getgiffgaff.com/guides/giffgaff-credit-spend-cap/)）。
@@ -133,9 +163,11 @@
 
 ---
 
-## 9. 欧盟漫游与更稳妥的海外备选保号卡
+## 9. 欧盟漫游、新加坡银行开户与 2026 低成本海外备选保号卡
 
 - **欧盟漫游 5GB 上限**：持有效英国月度 Plan 在欧盟及指定地区漫游，每个周期有最高 5GB 公平使用流量上限；超出后按官方费率从 Credit 扣费（详见：[欧盟漫游资费说明](https://getgiffgaff.com/guides/giffgaff-eu-roaming-charges/)）。
-- **2026 分散风险建议**：对于绑定银行、证券、云服务或主力 AI 账号的用户，建议采用“主卡 + 备选保号卡”组合，避免单卡因漫游策略调整导致全部验证中断：
-  - 使用 **[30 秒海外 SIM 选卡器](https://getgiffgaff.com/tools/sim-selector/)** 快速对比英国 giffgaff、美国 T-Mobile / Ultra Mobile PayGo、香港 3HK / HaHaSIM 等方案。
-  - 阅读完整对比：[2026 长期海外漫游停机与更稳妥备选卡攻略](https://getgiffgaff.com/guides/giffgaff-2026-overseas-disconnection-alternatives/)。
+- **新加坡银行开户与 Digital Token 实务**：针对新加坡 **OCBC / DBS / UOB** 开户及 Digital Token 绑定手机号要求、海外漫游收短信边界与主备号规划，详见：[2026 新加坡银行开户手机号与 OCBC/DBS/UOB Digital Token 指南](https://getgiffgaff.com/guides/singapore-bank-account-phone-number-2026/)。
+- **2026 低成本海外保号卡横评（分散风险必备）**：对于绑定银行、证券、云服务或主力 AI 账号的用户，建议采用“主卡 + 备选保号卡”组合，避免单卡因漫游策略调整导致验证中断：
+  - **英 / 新 / 美低成本保号对比（giffgaff vs One NZ 360 天 vs ENC）**：[中文完整对比](https://getgiffgaff.com/guides/low-cost-keep-number-sim-giffgaff-one-nz-enc/) · [English Comparison](https://getgiffgaff.com/en/guides/low-cost-keep-number-sim-giffgaff-one-nz-enc/)
+  - **交互式选卡器**：[30 秒海外 SIM 选卡器](https://getgiffgaff.com/tools/sim-selector/)
+  - **2026 漫游停机与备选方案总览**：[2026 长期海外漫游停机与更稳妥备选卡攻略](https://getgiffgaff.com/guides/giffgaff-2026-overseas-disconnection-alternatives/)
