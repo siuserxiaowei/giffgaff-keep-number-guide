@@ -1,6 +1,6 @@
 # 2026 英国 giffgaff 实体 SIM / eSIM 激活、3DS 支付、保号与中国漫游全攻略
 
-[English Version](README.en.md) · [8 个免费免登录工具合集](https://getgiffgaff.com/tools/) · [£3 月套餐 vs £0 PAYG 对比](https://getgiffgaff.com/guides/giffgaff-3-pound-plan-china-keep-number/) · [2026 停机风险自测](https://getgiffgaff.com/tools/disconnection-risk-check/) · [180 天保号日历 (`.ics`)](https://getgiffgaff.com/tools/keep-number-reminder/) · [中文官网指南](https://getgiffgaff.com/)
+[English Version](README.en.md) · [11 个免费免登录工具合集](https://getgiffgaff.com/tools/) · [£3 月套餐 vs £0 PAYG 对比](https://getgiffgaff.com/guides/giffgaff-3-pound-plan-china-keep-number/) · [2026 停机风险自测](https://getgiffgaff.com/tools/disconnection-risk-check/) · [180 天保号日历 (`.ics`)](https://getgiffgaff.com/tools/keep-number-reminder/) · [中文官网指南](https://getgiffgaff.com/)
 
 > **独立声明**：本仓库由独立第三方英国 SIM 教程与免费工具站 [getgiffgaff.com](https://getgiffgaff.com/) 维护，**非英国 giffgaff Ltd. 官方组织**，不代表官方客服。所有资费、条款、PAC 携号转网与退款规则请以 [giffgaff.com](https://www.giffgaff.com/) 及 [help.giffgaff.com](https://help.giffgaff.com/) 官方页面为准。
 
@@ -30,7 +30,7 @@
 
 ---
 
-## 8 个免费免登录浏览器工具（纯前端计算，无需注册）
+## 11 个免费免登录浏览器工具（纯前端计算，无需注册）
 
 所有工具均可直接在浏览器使用，汇总入口：[中文工具中心](https://getgiffgaff.com/tools/) · [English Tools Hub](https://getgiffgaff.com/en/tools/)
 
@@ -44,6 +44,9 @@
 | **英国邮编格式校验器** | 校验激活/填表所需的英国 Postcode 语法格式（如 `SW1A 1AA`），避免填错被拒 | [校验英国邮编](https://getgiffgaff.com/tools/uk-postcode/) |
 | **G0 白卡 / G2 已激活卡现金成本试算** | 对比未激活空白卡（G0）与已激活成品卡（G2）的购卡、首充 £10 与首年保号现金成本 | [对比总成本](https://getgiffgaff.com/tools/g0-g2-total-cost/) |
 | **英国 O2 与中国漫游网络覆盖检测** | 核查英国 O2 频段覆盖、中国大陆移动/联通漫游信号兼容与手动选网建议 | [检测网络覆盖](https://getgiffgaff.com/tools/network-coverage-checker/) |
+| **英国号码格式转换与官方短码速查** | 转换 `+44` / `07` / E.164 标准格式并速查 `*100#`、`43430`、`65075` 等官方短码 | [转换英国号码](https://getgiffgaff.com/tools/uk-number-formatter/) |
+| **giffgaff APN 一键配置生成器** | 按 iPhone / 安卓品牌生成官方 `giffgaff.com` 上网与彩信 APN 参数 | [生成 APN 配置](https://getgiffgaff.com/tools/apn-config-generator/) |
+| **140+ 国行手机海外卡/写卡器兼容自查** | 核对国行苹果/华为/小米/OPPO/vivo 双卡槽与 eSIM 写卡器适配边界 | [自查国行机型](https://getgiffgaff.com/tools/china-phone-sim-compatibility/) |
 
 ---
 
@@ -171,3 +174,11 @@
   - **英 / 新 / 美低成本保号对比（giffgaff vs One NZ 360 天 vs ENC）**：[中文完整对比](https://getgiffgaff.com/guides/low-cost-keep-number-sim-giffgaff-one-nz-enc/) · [English Comparison](https://getgiffgaff.com/en/guides/low-cost-keep-number-sim-giffgaff-one-nz-enc/)
   - **交互式选卡器**：[30 秒海外 SIM 选卡器](https://getgiffgaff.com/tools/sim-selector/)
   - **2026 漫游停机与备选方案总览**：[2026 长期海外漫游停机与更稳妥备选卡攻略](https://getgiffgaff.com/guides/giffgaff-2026-overseas-disconnection-alternatives/)
+
+
+---
+
+## 10. 2026 长期漫游清退应急、英文退款模板与备用卡分流
+
+- **封号/清退 3 步止损与 3 份英文申诉模板（Ask an agent / Deadlock Letter / 境外人工 PAC）**：[giffgaff 封号清退与余额退款指南](https://getgiffgaff.com/guides/giffgaff-ban-refund/)
+- **主力实体卡方案对照**：[G2 已开通含余额英国卡（参考价 ¥218）](https://getgiffgaff.com/shop/giffgaff-g2/) · [G0 白卡 + £10 官方充值券套装（参考价 ¥248）](https://getgiffgaff.com/shop/giffgaff-g0-voucher-combo/) · [美国 ENC Mobile 等备用卡价目](https://getgiffgaff.com/shop/other-cards/)

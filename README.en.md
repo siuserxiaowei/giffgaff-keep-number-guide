@@ -1,10 +1,10 @@
 # 2026 UK giffgaff SIM Keep-Number, £3 Plan vs PAYG, 3DS Activation & Recovery Guide
 
-[中文版 (Chinese Guide)](README.md) · [8 Free Zero-Login Browser Tools](https://getgiffgaff.com/en/tools/) · [£3 Plan vs 60p/yr PAYG](https://getgiffgaff.com/en/guides/giffgaff-3-pound-plan-china-keep-number/) · [2026 Disconnection Risk Check](https://getgiffgaff.com/tools/disconnection-risk-check/) · [Keep-Number `.ics` Reminder](https://getgiffgaff.com/tools/keep-number-reminder/) · [getgiffgaff.com](https://getgiffgaff.com/)
+[中文版 (Chinese Guide)](README.md) · [11 Free Zero-Login Browser Tools](https://getgiffgaff.com/en/tools/) · [£3 Plan vs 60p/yr PAYG](https://getgiffgaff.com/en/guides/giffgaff-3-pound-plan-china-keep-number/) · [2026 Disconnection Risk Check](https://getgiffgaff.com/tools/disconnection-risk-check/) · [Keep-Number `.ics` Reminder](https://getgiffgaff.com/tools/keep-number-reminder/) · [getgiffgaff.com](https://getgiffgaff.com/)
 
 > **Independent Disclaimer**: This repository is maintained by [getgiffgaff.com](https://getgiffgaff.com/), an independent third-party UK SIM guide and free zero-login browser tools hub. It is **not** affiliated with giffgaff Ltd. Always refer to [giffgaff.com](https://www.giffgaff.com/) and [help.giffgaff.com](https://help.giffgaff.com/) for official terms, roaming tariffs, PAC codes, and refund policies.
 
-> **2026-12 Update**: Added the **giffgaff £3/mo Plan vs £0/mo PAYG (60p/year) breakdown**, **2026 Low-Cost Keep-Number Comparison (UK giffgaff vs NZ One NZ 360-day vs US ENC)**, **Singapore Bank Account Phone Number (OCBC/DBS/UOB Digital Token) guide**, **4 White-SIM guides**, and expanded the browser toolkit to **8 Free Zero-Login Tools** (including the **Network & Roaming Coverage Checker**).
+> **2026-12 Update**: Added the **giffgaff £3/mo Plan vs £0/mo PAYG (60p/year) breakdown**, **2026 Low-Cost Keep-Number Comparison (UK giffgaff vs NZ One NZ 360-day vs US ENC)**, **Singapore Bank Account Phone Number (OCBC/DBS/UOB Digital Token) guide**, **4 White-SIM guides**, and expanded the browser toolkit to **11 Free Zero-Login Tools** (including the **Network & Roaming Coverage Checker**).
 
 ---
 
@@ -26,7 +26,7 @@ Read the full comparison & auto-renew cancellation steps:
 
 ---
 
-## 8 Free Zero-Login Browser Tools
+## 11 Free Zero-Login Browser Tools
 
 All tools run directly in your browser with zero login and no installation: [English Tools Hub](https://getgiffgaff.com/en/tools/) · [中文工具合集](https://getgiffgaff.com/tools/)
 
@@ -40,6 +40,9 @@ All tools run directly in your browser with zero login and no installation: [Eng
 | **UK Postcode Syntax Validator** | Validates UK postcode formatting (e.g., `SW1A 1AA`) before SIM activation or registration forms | [Validate Postcode](https://getgiffgaff.com/tools/uk-postcode/) |
 | **G0 / G2 Cash Cost Calculator** | Compares total cash outlay for an unactivated white SIM (G0) vs a pre-activated SIM (G2) over year one | [Compare G0 vs G2](https://getgiffgaff.com/tools/g0-g2-total-cost/) |
 | **UK O2 & China Roaming Network Coverage Checker** | Checks UK O2 bands, China Mobile / China Unicom roaming compatibility, and manual network selection tips | [Check Coverage](https://getgiffgaff.com/tools/network-coverage-checker/) |
+| **UK Number Formatter & Short-Code Cheat Sheet** | Converts `+44` / `07` / E.164 formats and lists official USSD/SMS codes (`*100#`, `65075`) | [Format Number](https://getgiffgaff.com/tools/uk-number-formatter/) |
+| **giffgaff APN Config Generator** | Generates exact `giffgaff.com` APN settings for iPhone, Samsung, Pixel, Xiaomi, and Huawei | [Generate APN](https://getgiffgaff.com/tools/apn-config-generator/) |
+| **China Phone Overseas SIM/eSIM Checker (140+ Models)** | Checks physical SIM vs eSIM compatibility across 140+ mainland China phone models | [Check Phone](https://getgiffgaff.com/tools/china-phone-sim-compatibility/) |
 
 ---
 
@@ -89,3 +92,11 @@ If your number receives a disconnection notice or enters deactivation:
 2. **Use a 5th-Month Reminder Buffer**: Don't wait until the final week of the 6-calendar-month window.
 3. **Check Device eSIM & Roaming Bands First**: giffgaff issues eSIM via its official app (no static QR code). Verify China-mainland iPhone Air eSIM-only caveats with the [24-Model eSIM Compatibility Checker](https://getgiffgaff.com/tools/esim-compatibility/) and roaming network bands with the [Network Coverage Checker](https://getgiffgaff.com/tools/network-coverage-checker/).
 4. **Keep Account Email Accessible**: Your registered email is required for 2FA, login recovery, and SIM/eSIM swaps.
+
+
+---
+
+## 2026 Roaming Disconnection Refund Templates & Combo Options
+
+- **3 Copyable Official Appeal & Refund Templates (PAC / 90-Day Credit Refund / Deadlock Letter)**: [giffgaff Ban & Roaming Termination Refund Guide](https://getgiffgaff.com/guides/giffgaff-ban-refund/)
+- **China-Friendly Physical SIM Options**: [English SIM & Voucher Hub](https://getgiffgaff.com/en/shop/) · [G2 Pre-Activated UK SIM (¥218)](https://getgiffgaff.com/shop/giffgaff-g2/) · [G0 Blank SIM + £10 Official Voucher Combo (¥248)](https://getgiffgaff.com/en/shop/giffgaff-g0-voucher-combo/)
