@@ -8,6 +8,18 @@
 
 **快捷导航**：[12 个免费免登录工具 (`/tools/`)](https://getgiffgaff.com/tools/) · [English Tools Hub (`/en/tools/`)](https://getgiffgaff.com/en/tools/) · [海外手机卡对比中心 (`/compare/`)](https://getgiffgaff.com/compare/) · [姊妹仓库：国内激活与 Python `.ics` 脚本库](https://github.com/siuserxiaowei/giffgaff-china-activation-guide)
 
+### 🧰 免费免登录在线工具（纯前端 · 零上传 · 零 PII）
+
+以下工具全部在你的浏览器本地运行，不上传手机号、ICCID 或设备信息，断网保存后也可离线核对：
+
+| 工具 | 解决什么问题 | 直接打开 |
+| :--- | :--- | :--- |
+| **国行手机兼容自查** | 30 秒判断国行/港版/美版手机能否用 giffgaff 实体卡或 eSIM（含国行 iPhone Air 纯 eSIM 边界） | [打开工具](https://getgiffgaff.com/tools/china-phone-sim-compatibility/?utm_source=dist_github) |
+| **离线 ICCID / EID 解码器** | 纯前端解码 18–20 位 ICCID（Luhn）与校验 32 位 eSIM EID（GSMA SGP.22 Mod-97） | [打开工具](https://getgiffgaff.com/tools/iccid-eid-decoder/?utm_source=dist_github) |
+| **第 5 个月保号日历生成器** | 输入上次计费动作日期，导出 `.ics` 系统日历提醒（Apple / Google / Outlook 通用），防 6 个自然月休眠停号 | [打开工具](https://getgiffgaff.com/tools/keep-number-reminder/?utm_source=dist_github) |
+
+> 完整 12 款免费工具见 [getgiffgaff 工具中心](https://getgiffgaff.com/tools/?utm_source=dist_github)；命令行用户可用姊妹仓的 [Python 零依赖 `.ics` 脚本](https://github.com/siuserxiaowei/giffgaff-china-activation-guide)。
+
 > **独立第三方非官方声明**：本仓库由独立第三方双语英国/香港/美国 SIM 实操教程、免费工具与实体卡零售支持站 [getgiffgaff.com](https://getgiffgaff.com/) 维护，**非英国 giffgaff Ltd.、Virgin Media O2、ENC Mobile 或任何电信运营商官方组织，不代表官方客服**。所有实时资费、漫游政策（含 Term 2.9）、30 天 PAC 携号转网与 90 天余额退款规则，请以 [giffgaff.com](https://www.giffgaff.com/) 及 [help.giffgaff.com](https://help.giffgaff.com/) 官方最新页面为准。
 
 ---
