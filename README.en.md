@@ -1,12 +1,12 @@
 # 2026–2027 UK giffgaff SIM Keep-Number, 3DS Voucher Fix, Roaming & Recovery Manual (Flagship Edition)
 
 [![Updated](https://img.shields.io/badge/Updated-2026--12%20%7C%202027%20Flagship-0f766e)](https://getgiffgaff.com/en/)
-[![Zero-Login Tools](https://img.shields.io/badge/Browser%20Tools-12%20Free%20Client--Side%20Utilities-1d4ed8)](https://getgiffgaff.com/en/tools/)
-[![Compare Matrix](https://img.shields.io/badge/SIM%20Matrix-UK%20%2F%20HK%20%2F%20US%2035--SKU%20Catalog-4f46e5)](https://getgiffgaff.com/compare/)
+[![Zero-Login Tools](https://img.shields.io/badge/Browser%20Tools-12%20Free%20Client--Side%20Utilities-1d4ed8)](https://getgiffgaff.com/en/tools/?utm_source=dist_github)
+[![Compare Matrix](https://img.shields.io/badge/SIM%20Matrix-4%20UK%20%2B%206%20HK%2FUS%20Curated%20Lineup-4f46e5)](https://getgiffgaff.com/compare/)
 
 **Languages**: **[简体中文 (Chinese Complete Manual)](README.md)** · **English**
 
-**Quick Hubs**: [12 Free Browser Tools (EN)](https://getgiffgaff.com/en/tools/) · [12 个免费工具 (ZH)](https://getgiffgaff.com/tools/) · [English Guide Hub](https://getgiffgaff.com/en/) · [Sibling Repo: China Activation & Python `.ics` CLI](https://github.com/siuserxiaowei/giffgaff-china-activation-guide)
+**Quick Hubs**: [12 Free Browser Tools (EN)](https://getgiffgaff.com/en/tools/?utm_source=dist_github) · [12 个免费工具 (ZH)](https://getgiffgaff.com/tools/?utm_source=dist_github) · [Verified Open Datasets (`datasets/`)](https://github.com/siuserxiaowei/giffgaff-china-activation-guide/tree/main/datasets) · [English Guide Hub](https://getgiffgaff.com/en/) · [Sibling Repo: China Activation & Python `.ics` CLI](https://github.com/siuserxiaowei/giffgaff-china-activation-guide)
 
 > **Independent Third-Party Disclaimer**: Maintained by [getgiffgaff.com](https://getgiffgaff.com/), an independent third-party bilingual UK/HK/US SIM guide, free zero-login browser tools hub, and physical SIM / official voucher retail support site. **Not affiliated with, endorsed by, or acting on behalf of giffgaff Ltd., Virgin Media O2, China Telecom Americas (ENC Mobile), or any telecom carrier.** Always check live carrier policies, roaming tariffs, PAC port-out rules, and credit refund terms on [giffgaff.com](https://www.giffgaff.com/) and [help.giffgaff.com](https://help.giffgaff.com/).
 
@@ -40,7 +40,7 @@ Per [giffgaff's official deactivation policy](https://help.giffgaff.com/en/artic
 | Leave phone powered on / receive free OTP texts (`£0`) | ❌ **No** | **#1 Deactivation Trap**: free incoming SMS produces zero billing record |
 | Send Wi-Fi iMessage or Android RCS chat messages | ❌ **Do Not Rely** | Does not hit carrier SMS billing unless `30p` credit is deducted; disable RCS/iMessage before sending your keep-alive SMS |
 
-- **5th-Month Safety Buffer**: Right after every keep-alive SMS, export a 5th-calendar-month alert (`~150 days`) via the **[Keep-Number `.ics` Calendar Reminder](https://getgiffgaff.com/tools/keep-number-reminder/)** (or the sibling repo's Python 3 CLI script).
+- **5th-Month Safety Buffer**: Right after every keep-alive SMS, export a 5th-calendar-month alert (`~150 days`) via the **[Keep-Number `.ics` Calendar Reminder](https://getgiffgaff.com/en/tools/keep-number-reminder/?utm_source=dist_github)** (or the sibling repo's Python 3 CLI script).
 
 ### 1.2 Term 2.9 Extended Overseas Roaming Policy Exposure
 - Under [giffgaff Terms & Conditions](https://www.giffgaff.com/boiler-plate/terms) (Section 2.9), giffgaff SIMs are designed primarily for UK residents with periodic travel. Numbers living permanently outside the UK without UK network presence may still face policy reviews or roaming restrictions **even when** 6-month inactivity texts are sent on time.
@@ -86,7 +86,7 @@ When buying a pre-activated SIM (e.g., `¥218` G2 Credit SIM) to save `¥30` ove
 1. **Change Account Email** at `giffgaff.com/profile/details` to your own permanent personal email.
 2. **Reset Account Password** to a unique password stored in your password manager.
 3. **Verify Auto-Renew & Auto-Topup = OFF** under *Payment details* with zero saved payment cards.
-4. **Apply 30-Second Phone Anti-Drain Settings** and export your 5th-month alert via the [`.ics` Reminder Tool](https://getgiffgaff.com/tools/keep-number-reminder/).
+4. **Apply 30-Second Phone Anti-Drain Settings** and export your 5th-month alert via the [`.ics` Reminder Tool](https://getgiffgaff.com/en/tools/keep-number-reminder/?utm_source=dist_github).
 
 ---
 
@@ -115,7 +115,7 @@ When buying a pre-activated SIM (e.g., `¥218` G2 Credit SIM) to save `¥30` ove
 1. **No Unconditional OTP or Platform Approval Guarantee**: Third-party apps, AI services, and financial institutions enforce independent IP, device, and KYC checks; SMS delivery or signup approval is never unconditionally guaranteed.
 2. **Zero Virtual SMS Platforms / Zero Address Fabrication**: We never operate shared SMS-receiving pools or VoIP farms, never teach fabricated US E911 or UK billing addresses, and never promote terminal geofence workarounds.
 3. **Zero Credential Collection**: `getgiffgaff.com` never logs into customer carrier accounts and never asks for passwords, SMS OTP codes, PAC codes, full unredeemed 16-digit voucher codes, bank card numbers, or ID scans.
-4. **Independent Third-Party Entity**: Maintained independently by [getgiffgaff.com](https://getgiffgaff.com/) ([English Hub](https://getgiffgaff.com/en/) · [Tools](https://getgiffgaff.com/en/tools/) · [Compare](https://getgiffgaff.com/compare/)), unaffiliated with giffgaff Ltd. or any carrier.
+4. **Independent Third-Party Entity**: Maintained independently by [getgiffgaff.com](https://getgiffgaff.com/) ([English Hub](https://getgiffgaff.com/en/) · [Tools](https://getgiffgaff.com/en/tools/?utm_source=dist_github) · [Compare](https://getgiffgaff.com/compare/)), unaffiliated with giffgaff Ltd. or any carrier.
 
 ---
 
@@ -125,22 +125,22 @@ When buying a pre-activated SIM (e.g., `¥218` G2 Credit SIM) to save `¥30` ove
 
 All utilities run locally in your browser with **no login, no tracking of phone numbers/ICCIDs, and bilingual EN/ZH support**:
 
-👉 **Hubs**: [English Tools Hub (`/en/tools/`)](https://getgiffgaff.com/en/tools/) · [中文工具中心 (`/tools/`)](https://getgiffgaff.com/tools/)
+👉 **Hubs**: [English Tools Hub (`/en/tools/`)](https://getgiffgaff.com/en/tools/?utm_source=dist_github) · [中文工具中心 (`/tools/`)](https://getgiffgaff.com/tools/?utm_source=dist_github)
 
 | # | Tool Name | What It Solves | Canonical Tool URL |
 | :---: | :--- | :--- | :--- |
-| 1 | **China Phone & Overseas SIM / eSIM Compatibility Checker** | Checks 9 handset sale regions (China/HK/US/Global iPhone & Android) across 6 overseas SIM types, native eSIM limits & physical eSIM writers | [Open Checker](https://getgiffgaff.com/tools/china-phone-sim-compatibility/) |
-| 2 | **30-Second Smart Overseas SIM Selector** | Matches UK (`+44`), HK (`+852`), and US (`+1`) options across our 35-SKU reference catalog to your SIM tray, use case, and budget | [Run Selector](https://getgiffgaff.com/tools/sim-selector/) |
+| 1 | **China Phone & Overseas SIM / eSIM Compatibility Checker** | Checks 9 handset sale regions (China/HK/US/Global iPhone & Android) across 6 overseas SIM types, native eSIM limits & physical eSIM writers | [Open Checker](https://getgiffgaff.com/en/tools/china-phone-sim-compatibility/?utm_source=dist_github) |
+| 2 | **30-Second Smart Overseas SIM Selector** | Matches UK (`+44`), HK (`+852`), and US (`+1`) options across our 4 UK + 6 HK/US curated lineup to your SIM tray, use case, and budget | [Run Selector](https://getgiffgaff.com/tools/sim-selector/) |
 | 3 | **giffgaff eSIM & Device Compatibility Checker** | Verifies exact handset models & sale regions (including **eSIM-only China-mainland iPhone Air** and US eSIM-only iPhones) before setup | [Check Device](https://getgiffgaff.com/tools/esim-compatibility/) |
 | 4 | **UK Postcode Format Validator & Activation Helper** | Validates BS 7666 UK postcode syntax locally (e.g., `SW1A 1AA`) and explains compliant address entry before SIM activation | [Validate Postcode](https://getgiffgaff.com/tools/uk-postcode/) |
 | 5 | **giffgaff G0 / G2 Cash Cost Calculator** | Compares single-path CNY cash outlay across G2 Pre-Activated (`¥218`), G0 + `£10` Voucher Combo (`¥248`), and G0 Blank (`¥89`) alongside GBP credit | [Compare G0 vs G2](https://getgiffgaff.com/tools/g0-g2-total-cost/) |
 | 6 | **giffgaff China PAYG Roaming Cost Calculator** | Estimates mainland China PAYG credit burn (`30p`/SMS, `20p`/MB data, `£1`/min calls, `£0` incoming SMS) vs 30-day Travel Data Add-ons | [Calculate Costs](https://getgiffgaff.com/tools/china-roaming-cost/) |
 | 7 | **UK Network Coverage & China Roaming Signal Checker** | Checks UK O2 host routing plus OS-specific China Mobile / China Unicom Manual Roam steps and cellular anti-drain checklists | [Check Signal](https://getgiffgaff.com/tools/network-coverage-checker/) |
 | 8 | **giffgaff 2026 Disconnection Risk & Alternatives Checker** | Separates 6-calendar-month inactivity from Term 2.9 extended overseas roaming risk, with 30-day PAC & 90-day refund guidance | [Open Diagnostic](https://getgiffgaff.com/tools/disconnection-risk-check/) |
-| 9 | **giffgaff Keep-Number Calendar Reminder (`.ics`)** | Verifies qualifying chargeable actions and exports a 5th-calendar-month `.ics` reminder for Apple / Google / Outlook calendars | [Generate `.ics`](https://getgiffgaff.com/tools/keep-number-reminder/) |
+| 9 | **giffgaff Keep-Number Calendar Reminder (`.ics`)** | Verifies qualifying chargeable actions and exports a 5th-calendar-month `.ics` reminder for Apple / Google / Outlook calendars | [Generate `.ics`](https://getgiffgaff.com/en/tools/keep-number-reminder/?utm_source=dist_github) |
 | 10 | **giffgaff APN Config Generator & Manual Roam Helper** | Generates official Internet APN parameters (`giffgaff.com` / `gg` / `p` / MCC `234` / MNC `10`) and iOS/Android Manual Roam workflows | [Generate APN](https://getgiffgaff.com/tools/apn-config-generator/) |
 | 11 | **UK `+44` Mobile Number Formatter & Shortcodes Reference** | Formats `07xxx`, `+44 7xxx`, and E.164 inputs locally for bank/AI forms, with official shortcodes (`*100#`, `43430`, `43431`, `1626`, `65075`) | [Format `+44`](https://getgiffgaff.com/tools/uk-number-formatter/) |
-| 12 | **Offline ICCID & 32-Digit EID Decoder (Luhn + Mod-97)** | Locally validates 18–20 digit SIM ICCIDs (Luhn + UK/HK/US carrier prefixes) and 32-digit eSIM EIDs (GSMA SGP.22 ISO 7064 Mod-97 + check digits) | [Decode ICCID/EID](https://getgiffgaff.com/tools/iccid-eid-decoder/) |
+| 12 | **Offline ICCID & 32-Digit EID Decoder (Luhn + Mod-97)** | Locally validates 18–20 digit SIM ICCIDs (Luhn + UK/HK/US carrier prefixes) and 32-digit eSIM EIDs (GSMA SGP.22 ISO 7064 Mod-97 + check digits) | [Decode ICCID/EID](https://getgiffgaff.com/en/tools/iccid-eid-decoder/?utm_source=dist_github) |
 
 ### 8.2 2026–2027 Physical SIM Real-World Use-Case Quick Reference
 
@@ -151,6 +151,10 @@ All utilities run locally in your browser with **no login, no tracking of phone 
 | **UK Study Pre-Departure & Return**<br>*(University Forms, Heathrow Landing, Leaving UK PAC Keep-Number)* | Pre-departure students get a live `+44` number before flying; returning graduates can switch off monthly plans onto `£0`/month PAYG (or port via PAC) before leaving the UK. | Keep `Pay As You Go` while in China; only buy UK monthly data plans when landing in the UK, and turn off auto-renew before flying home. | [Keep UK Number Before Leaving UK](https://getgiffgaff.com/en/guides/keep-uk-number-before-leaving-uk-port-to-giffgaff-pac/) · [UK Pre-Departure SIM (ZH)](https://getgiffgaff.com/guides/uk-study-pre-departure-giffgaff-activated-sim/) |
 | **China-Mainland iPhone & Android Anti-Drain**<br>*(incl. China iPhone Air eSIM-Only Hardware Limits)* | Unlocked dual-SIM phones roam onto China Mobile / China Unicom automatically for free incoming OTP texts. | Lock down **3 silent balance leaks**: Data Roaming (`20p`/MB), iOS iMessage/FaceTime `+44` SMS registration (`30p`/attempt), and overseas voicemail (`£1`/min). **China-mainland iPhone Air lacks a physical SIM tray** and has regional eSIM restrictions—pair a spare unlocked physical-SIM phone rather than attempting geofence bypasses. | [Stop iMessage 30p Charges](https://getgiffgaff.com/en/guides/uk-number-imessage-activation-charges/) · [eSIM-Only iPhone Outside UK](https://getgiffgaff.com/en/guides/esim-only-iphone-activate-giffgaff-outside-uk-2026/) |
 
-### 8.3 Transparent Cost & 35-SKU Reference Catalog Pointer
+### 8.3 Transparent Cost & 4 UK + 6 HK/US Curated Lineup Pointer
 
-To keep this keep-number manual concise without duplicating merchandise tables: `getgiffgaff.com` maintains a **35-SKU reference catalog (including 10 active transparent SKUs and manual-inquiry tiers)** where all independent third-party CNY retail references (e.g., G2 Pre-Activated `¥218`, G0+`£10` Voucher Combo `¥248`, G0 Blank `¥89`, Official `£10` 16-digit Voucher `¥159` zero shipping, US ENC Physical SIM `¥149`; domestic China courier confirmed separately for physical SIMs) are strictly separated from official carrier GBP/USD tariffs—see the full breakdown in our sibling **[`giffgaff-china-activation-guide` Cost Appendix](https://github.com/siuserxiaowei/giffgaff-china-activation-guide)**, **[English Shop (`/en/shop/`)](https://getgiffgaff.com/en/shop/)**, or **[G0 / G2 Cash Cost Calculator](https://getgiffgaff.com/tools/g0-g2-total-cost/)**.
+To keep this keep-number manual concise without duplicating merchandise tables: `getgiffgaff.com` maintains a **4 UK + 6 HK/US curated lineup** where all independent third-party CNY retail references (e.g., G2 Pre-Activated `¥218`, G0+`£10` Voucher Combo `¥248`, G0 Blank `¥89`, Official `£10` 16-digit Voucher `¥159` zero shipping, US ENC Physical SIM `¥149`; domestic China courier confirmed separately for physical SIMs) are strictly separated from official carrier GBP/USD tariffs—see the full breakdown in our sibling **[`giffgaff-china-activation-guide` Cost Appendix](https://github.com/siuserxiaowei/giffgaff-china-activation-guide)**, **[English Shop (`/en/shop/`)](https://getgiffgaff.com/en/shop/)**, or **[G0 / G2 Cash Cost Calculator](https://getgiffgaff.com/tools/g0-g2-total-cost/)**.
+
+### 8.4 Verified Open Datasets (Sibling Repo `datasets/`)
+
+Our 5 independent research datasets (42 regional iPhone eSIM specs, 7 UK SIM brand comparison, 5-destination giffgaff roaming tariffs, UK banking SMS/app triage, and 360-day multi-SIM cost models) are published openly in our sibling repo: 👉 **[`siuserxiaowei/giffgaff-china-activation-guide/tree/main/datasets`](https://github.com/siuserxiaowei/giffgaff-china-activation-guide/tree/main/datasets)**.

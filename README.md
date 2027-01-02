@@ -2,11 +2,11 @@
 
 [![Updated](https://img.shields.io/badge/版本更新-2026--12%20%7C%202027%20旗舰版-0f766e)](https://getgiffgaff.com/)
 [![Zero-Login Tools](https://img.shields.io/badge/免登录工具-12%20款纯前端浏览器小工具-1d4ed8)](https://getgiffgaff.com/tools/?utm_source=dist_github)
-[![Compare Matrix](https://img.shields.io/badge/选卡横评-英%20%2F%20港%20%2F%20美%2035%20款参考目录-4f46e5)](https://getgiffgaff.com/compare/)
+[![Compare Matrix](https://img.shields.io/badge/选卡横评-英国%204%20款%20%2B%20港美%206%20款精选-4f46e5)](https://getgiffgaff.com/compare/)
 
 **语言切换**：**简体中文** · **[English Flagship Guide](README.en.md)**
 
-**快捷导航**：[12 个免费免登录工具 (`/tools/`)](https://getgiffgaff.com/tools/?utm_source=dist_github) · [English Tools Hub (`/en/tools/`)](https://getgiffgaff.com/en/tools/?utm_source=dist_github) · [海外手机卡对比中心 (`/compare/`)](https://getgiffgaff.com/compare/) · [姊妹仓库：国内激活与 Python `.ics` 脚本库](https://github.com/siuserxiaowei/giffgaff-china-activation-guide)
+**快捷导航**：[12 个免费免登录工具 (`/tools/`)](https://getgiffgaff.com/tools/?utm_source=dist_github) · [English Tools Hub (`/en/tools/`)](https://getgiffgaff.com/en/tools/?utm_source=dist_github) · [海外手机卡对比中心 (`/compare/`)](https://getgiffgaff.com/compare/) · [公开核验数据集 (`datasets/`)](https://github.com/siuserxiaowei/giffgaff-china-activation-guide/tree/main/datasets) · [姊妹仓库：国内激活与 Python `.ics` 脚本库](https://github.com/siuserxiaowei/giffgaff-china-activation-guide)
 
 ### 🧰 免费免登录在线工具（纯前端 · 零上传 · 零 PII）
 
@@ -168,7 +168,7 @@
 | # | 工具名称 | 核心用途 | Canonical 真实直达入口 |
 | :---: | :--- | :--- | :--- |
 | 1 | **国行手机与海外 SIM / eSIM 兼容性检测** | 覆盖 9 类手机版本（国行/港版/美版/全球版 iPhone 与安卓）× 6 类海外卡、原生 eSIM 与实体写卡器边界 | [打开兼容检测](https://getgiffgaff.com/tools/china-phone-sim-compatibility/?utm_source=dist_github) |
-| 2 | **30 秒智能海外保号 SIM 选卡器** | 按目的地、接码/开户场景、手机卡槽硬件、激活偏好与预算筛选英/港/美 35 款参考目录方案 | [开始 30 秒选卡](https://getgiffgaff.com/tools/sim-selector/) |
+| 2 | **30 秒智能海外保号 SIM 选卡器** | 按目的地、接码/开户场景、手机卡槽硬件、激活偏好与预算筛选英国 4 款 + 港美 6 款精选方案 | [开始 30 秒选卡](https://getgiffgaff.com/tools/sim-selector/) |
 | 3 | **giffgaff eSIM 与机型区域兼容性检测** | 精确核查主流手机型号与销售地区（含**国行 iPhone Air 纯 eSIM 无卡槽限制**与美版无卡槽 iPhone） | [检测设备兼容性](https://getgiffgaff.com/tools/esim-compatibility/) |
 | 4 | **英国邮编 BS 7666 格式校验与激活辅助** | 本地校验激活填表所需的英国 Postcode 语法（如 `SW1A 1AA`）与合规地址填写说明 | [校验英国邮编](https://getgiffgaff.com/tools/uk-postcode/) |
 | 5 | **giffgaff G0 / G2 现金总成本计算器** | 单路径对比 G2 成品卡（`¥218`）、G0+`£10` 套装（`¥248`）与 G0 白卡（`¥89`）的人民币总支出与英镑余额 | [对比总成本](https://getgiffgaff.com/tools/g0-g2-total-cost/) |
@@ -189,6 +189,10 @@
 | **英国留学行前准备**<br>*(院校系统登记、签证住宿联系、希思罗落地联网)* | 出发前在国内提前拿到真实 `+44` 号码完成学校、银行预约与接机登记；飞抵英国后原号无缝切换为英国本地月度流量套餐（Plan）。 | 在国内待发期间只选 `Pay As You Go`（0 月租保留 Credit），不要提前购买仅限英国/欧盟使用的月度 Plan；起飞当日或落地英国后再买套餐。 | [英国留学行前已激活卡指南](https://getgiffgaff.com/guides/uk-study-pre-departure-giffgaff-activated-sim/) · [希思罗落地激活上网](https://getgiffgaff.com/guides/uk-sim-at-heathrow/) · [伦敦/曼城学生选卡](https://getgiffgaff.com/guides/8-uk-sim-choice/) |
 | **国行 iPhone / 安卓防扣费设置**<br>*(含国行 iPhone Air 纯 eSIM 边界)* | 国行无锁双卡手机插实体卡即可直连中国移动/联通漫游收免费验证码，无需复杂配网。 | 插卡立刻封堵 **3 大隐形扣费漏斗**：① 关闭该卡数据漫游及双卡“允许切换蜂窝数据”（防 `20p/MB`）；② iPhone 信息与 FaceTime 取消勾选 `+44`（防静默发 `30p` 英国激活短信）；③ 找官方 Agent 关境外语音信箱（防漏接来电扣 `£1/分钟`）。**国行 iPhone Air 无实体卡槽且受大陆 eSIM 政策约束，无法插海外实体卡或写卡器，严禁尝试违规绕过地理围栏，建议搭配一台无锁实体卡槽备用机。** | [激活后必做 4 件事](https://getgiffgaff.com/blog/giffgaff-after-activation/) · [iMessage 扣 30p 修复](https://getgiffgaff.com/guides/uk-number-imessage-activation-deduction-fix/) · [国行 iPhone Air 选卡方案](https://getgiffgaff.com/guides/iphone-air-china-esim-overseas-sim-guide/) |
 
-### 9.3 透明成本拆解与 35 款参考目录指引
+### 9.3 透明成本拆解与英国 4 款 + 港美 6 款精选指引
 
-为避免双仓重复维护宽幅价目表：本站统一维护 **35 款参考目录（含 10 款主推透明 SKU 及人工询价档位）**，所有独立第三方人民币零售参考价（如 G2 预激活成品卡 `¥218`、G0 白卡+`£10` 官方券组合 `¥248`、G0 空白卡 `¥89`、`£10` 16 位电子充值券 `¥159` 零运费、美国 ENC 实体卡 `¥149`，实体卡国内快递费另计）均与运营商英镑/美元官方资费严格分离——完整逐项成本对比表请直接查阅姊妹仓库 **[`giffgaff-china-activation-guide` 中文手册附录](https://github.com/siuserxiaowei/giffgaff-china-activation-guide/blob/main/README.zh.md)**、**[中文商城参考目录 (`/shop/`)](https://getgiffgaff.com/shop/)** 或 **[G0 / G2 现金总成本计算器](https://getgiffgaff.com/tools/g0-g2-total-cost/)**。
+为避免双仓重复维护宽幅价目表：本站统一维护 **英国 4 款 + 港美 6 款精选目录**，所有独立第三方人民币零售参考价（如 G2 预激活成品卡 `¥218`、G0 白卡+`£10` 官方券组合 `¥248`、G0 空白卡 `¥89`、`£10` 16 位电子充值券 `¥159` 零运费、美国 ENC 实体卡 `¥149`，实体卡国内快递费另计）均与运营商英镑/美元官方资费严格分离——完整逐项成本对比表请直接查阅姊妹仓库 **[`giffgaff-china-activation-guide` 中文手册附录](https://github.com/siuserxiaowei/giffgaff-china-activation-guide/blob/main/README.zh.md)**、**[中文商城参考目录 (`/shop/`)](https://getgiffgaff.com/shop/)** 或 **[G0 / G2 现金总成本计算器](https://getgiffgaff.com/tools/g0-g2-total-cost/)**。
+
+### 9.4 公开核验数据集（姊妹仓 `datasets/`）
+
+5 份独立调研数据集（42 地区 iPhone eSIM 规格、英国 7 大运营商套餐、giffgaff 五国漫游费率、英国银行短信/App 验证排障、4 张热门保号卡 360 天成本模型）统一托管在姊妹仓库：👉 **[`siuserxiaowei/giffgaff-china-activation-guide/tree/main/datasets`](https://github.com/siuserxiaowei/giffgaff-china-activation-guide/tree/main/datasets)**。
