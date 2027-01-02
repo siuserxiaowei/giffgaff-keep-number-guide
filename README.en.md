@@ -14,7 +14,7 @@
 
 ## Table of Contents
 
-- [1. 5-Month Keep-Number Quickstart & `~60p/Year` Chargeable Checklist (Inactivity vs Term 2.9)](#1-5-month-keep-number-quickstart--60pyear-chargeable-checklist-inactivity-vs-term-29)
+- [1. 5-Month Keep-Number Quickstart & `30p` SMS Chargeable Checklist (Inactivity vs Term 2.9)](#1-5-month-keep-number-quickstart--30p-sms-chargeable-checklist-inactivity-vs-term-29)
 - [2. China Mainland PAYG Roaming Tariffs, 30-Second Anti-Drain Setup & Shortcodes](#2-china-mainland-payg-roaming-tariffs-30-second-anti-drain-setup--shortcodes)
 - [3. Post-Deactivation Rescue: 30-Day PAC Port-Out & 90-Day Credit Refund Windows](#3-post-deactivation-rescue-30-day-pac-port-out--90-day-credit-refund-windows)
 - [4. China Bank Card 3DS2 Decline Voucher Fix & G2 4-Step Ownership Handover](#4-china-bank-card-3ds2-decline-voucher-fix--g2-4-step-ownership-handover)
@@ -25,16 +25,16 @@
 
 ---
 
-## 1. 5-Month Keep-Number Quickstart & `~60p/Year` Chargeable Checklist (Inactivity vs Term 2.9)
+## 1. 5-Month Keep-Number Quickstart & `30p` SMS Chargeable Checklist (Inactivity vs Term 2.9)
 
 Long-term overseas holders in 2026–2027 **must track two separate carrier mechanisms**:
 
-### 1.1 Six-Calendar-Month Inactivity Rule & `~60p/Year` Checklist
+### 1.1 Six-Calendar-Month Inactivity Rule & `30p` SMS Checklist
 Per [giffgaff's official deactivation policy](https://help.giffgaff.com/en/articles/242797-understanding-why-your-number-has-been-deactivated), a SIM must record **at least one qualifying chargeable action every 6 calendar months**, or it will be deactivated:
 
 | Action | Resets 6-Month Timer? | Operational Verification Note |
 | :--- | :---: | :--- |
-| Send 1 standard cellular SMS (e.g., to `+86` or `+44`) | ✅ **Yes** | **Lowest-cost keep-alive (`30p`/text, 1 text every 5 months ≈ `60p/year`)**; verify actual `£0.30` deduction on your [Usage Statement](https://getgiffgaff.com/en/guides/giffgaff-usage-statement-balance-check/) after 24–48h |
+| Send 1 standard cellular SMS (e.g., to `+86` or `+44`) | ✅ **Yes** | **Lowest-cost keep-alive (`30p`/text; 2 texts = `60p`—check live tariff)**; verify actual `£0.30` deduction on your [Usage Statement](https://getgiffgaff.com/en/guides/giffgaff-usage-statement-balance-check/) after 24–48h |
 | Make a brief outbound voice call or chargeable session | ✅ **Yes** | Billed at `£1.00/min` in China; keep Data Roaming OFF |
 | Redeem a `£10` top-up voucher or buy credit/plan | ✅ **Yes** | Ideal when remaining PAYG credit drops below `£2` |
 | Leave phone powered on / receive free OTP texts (`£0`) | ❌ **No** | **#1 Deactivation Trap**: free incoming SMS produces zero billing record |
